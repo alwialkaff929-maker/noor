@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0f2c59">
+<title>متابعة طلاب مدرسة النور</title>
+<style>
+:root{--navy:#0f2c59;--green:#15803d;--gold:#b45309;--cream:#f6f3ec;--line:#e7e2d8;--muted:#64748b;--red:#b91c1c;--ink:#172033}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.7}button,input,select,textarea{font:inherit}button{cursor:pointer;border:0;border-radius:10px;padding:10px 15px;font-weight:700}input,select,textarea{width:100%;padding:10px 12px;border:1px solid #d9dce2;border-radius:10px;background:white}textarea{min-height:82px}.top{position:relative;isolation:isolate;overflow:hidden;background:var(--navy);color:#fff;padding:18px max(14px,calc((100% - 1080px)/2));min-height:112px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background-size:cover;background-position:center}.top:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,color-mix(in srgb,var(--navy),transparent 8%),color-mix(in srgb,var(--navy),transparent 22%));z-index:-1}.brand{display:flex;gap:11px;align-items:center}.logo{width:48px;height:48px;min-width:48px;border-radius:12px;background:#ffffff20;display:grid;place-items:center;font-size:24px;overflow:hidden}.logo img{width:100%;height:100%;object-fit:cover;display:block}.brand h1{font-size:18px;margin:0}.brand p{font-size:12px;margin:0;color:#dbeafe}.tabs{display:flex;gap:6px}.tab{background:#ffffff20;color:white}.tab.active{background:white;color:var(--navy)}main{max-width:1080px;margin:14px auto;padding:0 14px 28px}.page{display:none}.page.active{display:block}.card{background:#fff;border:1px solid var(--line);border-radius:13px;padding:13px;margin:9px 0;box-shadow:0 7px 22px #0f2c5909}.card h3{color:var(--navy);margin:0 0 12px}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.full{grid-column:1/-1}.field label{display:block;font-size:13px;font-weight:bold;margin-bottom:5px}.row{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.row>*{flex:1}.primary{background:var(--navy);color:#fff}.green{background:var(--green);color:#fff}.gold{background:var(--gold);color:#fff}.soft{background:#edf2f7;color:var(--navy)}.danger{background:#fee2e2;color:var(--red)}.whatsapp{background:#25d366;color:#fff}.small{padding:6px 10px;font-size:12px}.notice{display:none;padding:9px 12px;border-radius:9px;margin-top:10px}.notice.show{display:block}.ok{background:#dcfce7;color:#166534}.err{background:#fee2e2;color:#991b1b}.hidden{display:none!important}.intro h2{color:var(--navy);margin:0}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.stat{background:#f8fafc;border:1px solid #edf0f3;border-radius:11px;padding:11px}.stat span{display:block;color:var(--muted);font-size:12px}.stat b{font-size:19px;color:var(--navy)}.menu{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.tile{background:white;border:1px solid var(--line);border-radius:11px;padding:10px;text-align:right;color:var(--navy);min-height:100px}.tile span{font-size:23px;display:block}.tile b{display:block;margin-top:5px}.subview{display:none}.subview.active{display:block}.student-photo{width:116px;height:116px;object-fit:cover;border-radius:14px;border:2px solid #e5e7eb;cursor:zoom-in}.photo-wrap{display:flex;align-items:center;gap:13px;flex-wrap:wrap}.zoom-layer{position:fixed;inset:0;background:#000d;z-index:99;display:none;align-items:center;justify-content:center;padding:18px}.zoom-layer.open{display:flex}.zoom-layer img{max-width:96vw;max-height:88vh;object-fit:contain;border-radius:10px}.zoom-close{position:absolute;top:14px;left:14px;background:white;color:#111}.settings-preview{height:92px;border-radius:12px;background:var(--navy);background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;text-shadow:0 2px 5px #000;padding:10px;text-align:center}.searchline{margin:0 0 8px}.top .brand,.top .tabs{position:relative;z-index:1}.item{padding:8px 0;border-bottom:1px solid var(--line)}.item:last-child{border:0}.item p{margin:2px 0;color:var(--muted);font-size:12px}.pill{display:inline-block;background:#eff6ff;color:var(--navy);border-radius:20px;padding:2px 9px;font-size:12px;font-weight:bold}.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:10px}table{width:100%;border-collapse:collapse;min-width:480px}td,th{padding:9px;text-align:right;border-bottom:1px solid var(--line)}th{background:#f8fafc;color:var(--navy)}.editable-grid{width:100%;min-width:560px;border-collapse:collapse;table-layout:fixed;background:#fff}.editable-grid th,.editable-grid td{border:1px solid #9ca3af;padding:5px;text-align:center;vertical-align:middle}.editable-grid th{background:#eaf3ec}.editable-grid td input{border:0;border-radius:0;min-height:58px;padding:9px 6px;text-align:center;background:#fff;min-width:0;white-space:normal;overflow-wrap:anywhere;font-size:14px}.editable-grid th input{min-height:52px;text-align:center;font-weight:700;background:#fff;border:1px solid #d1d5db}.editable-grid th,.editable-grid td{min-width:150px}.date-hijri{display:block;color:var(--green);font-size:12px;font-weight:bold;margin-top:4px}.editable-grid td.grade-cell input{font-weight:bold;background:#f8fff8}.grid-tools{display:flex;gap:7px;flex-wrap:wrap;margin:9px 0}.grid-tools button{font-size:12px;padding:7px 10px}.grid-scroll{overflow-x:auto;border:1px solid #cbd5e1;border-radius:8px}.event{border-right:4px solid var(--gold);background:#fffbeb;padding:11px;border-radius:9px;margin:9px 0}.event.new{border-color:var(--green)}.notice-card{border-right:4px solid var(--green);background:#f0fdf4;padding:11px;border-radius:9px;margin:9px 0}.notice-card.call{border-color:var(--red);background:#fff1f2}.bar{height:10px;background:#e8edf2;border-radius:20px;overflow:hidden}.bar i{display:block;height:100%;background:var(--green)}.footer{text-align:center;color:var(--muted);font-size:12px;padding:15px}@media(max-width:650px){.grid{grid-template-columns:1fr}.full{grid-column:auto}.stats{grid-template-columns:repeat(2,1fr)}.menu{grid-template-columns:repeat(2,1fr)}.top{padding:12px;min-height:100px}.tabs{width:100%}.tab{flex:1;font-size:12px;padding:8px 4px}main{margin:14px auto;padding:0 10px 30px}.card{padding:13px}.brand h1{font-size:15px}}
+</style><script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+</head>
+<body>
+<header class="top"><div class="brand"><div class="logo" id="headerLogo">📖</div><div><h1>متابعة طلاب مدرسة النور</h1><p>لتحفيظ القرآن الكريم وعلومه الشرعية — الهجرين</p></div></div><nav id="tabs" class="tabs hidden"><button class="tab active" data-tab="parent">بوابة الطالب / ولي الأمر</button><button class="tab" data-tab="admin">بوابة المدير</button></nav></header>
+<main>
+<section id="gate" class="page active"><div class="intro"><h2>أهلاً بكم في مركز النور</h2><p class="muted">بوابة متابعة الحفظ والقراءة والحضور والعلوم الشرعية.</p></div>
+<div class="card"><h3>دخول الطالب أو ولي الأمر</h3><div class="row"><input id="studentCode" placeholder="أدخل رمز الطالب الخاص"><button id="studentLogin" class="primary">عرض المتابعة</button></div><div id="gateMsg" class="notice"></div><hr style="border:0;border-top:1px solid #eee;margin:18px 0"><h3>دخول المدير</h3><div class="row"><input id="adminPassword" type="password" placeholder="كلمة مرور المدير"><button id="adminLogin" class="green">دخول الإدارة</button></div><div id="adminGateMsg" class="notice"></div></div>
+<p class="muted" style="font-size:12px">الرمز الخاص بالطالب يفتح ملف الطالب المرتبط به مباشرة من قاعدة البيانات السحابية.</p></section>
+<section id="parent" class="page"><div class="row"><div><h2 id="pName" style="color:var(--navy);margin:0">ملف الطالب</h2><div id="pMeta" class="muted"></div></div><button id="parentRefresh" class="primary small">تحديث</button><button id="parentLogout" class="soft small">خروج</button></div><div id="parentReport"></div><div class="card"><h3>الإشعارات والتنبيهات</h3><div id="parentNotices"></div></div></section>
+<section id="admin" class="page"><div id="adminPanel" class="hidden"><div class="row"><b style="color:var(--navy)">لوحة إدارة مدرسة النور</b><button id="adminLogout" class="soft small">تسجيل الخروج</button></div>
+<div id="home" class="subview active"><div class="card"><h3>لوحة التحكم</h3><div class="field"><label>البحث السريع عن الطالب</label><input id="globalStudentSearch" placeholder="اكتب اسم الطالب أو الرمز أو الحلقة..."><div id="globalSearchResults"></div></div><div id="dashboardStats" class="stats"></div><div class="menu" style="margin-top:14px">
+<button class="tile" data-open="students"><span>👨‍🎓</span><b>الطلاب</b><small>إضافة وتعديل ملفاتهم</small></button>
+<button class="tile" data-open="attendance"><span>🗓️</span><b>الحضور والغياب</b><small>تسجيل يومي</small></button>
+<button class="tile" data-open="quran"><span>📖</span><b>متابعة القرآن</b><small>حفظ ومراجعة وقراءة</small></button>
+<button class="tile" data-open="subjects"><span>📚</span><b>العلوم الشرعية</b><small>المواد والتقييم</small></button>
+<button class="tile" data-open="notices"><span>🔔</span><b>الإشعارات والاستدعاءات</b><small>رسائل لولي الأمر</small></button>
+<button class="tile" data-open="database"><span>☁️</span><b>قاعدة البيانات</b><small>المزامنة السحابية</small></button>
+<button class="tile" data-open="security"><span>🔐</span><b>كلمة المرور</b><small>تغيير كلمة مرور المدير</small></button><button class="tile" data-open="appearance"><span>🎨</span><b>إعدادات البرنامج</b><small>اللون والشعار</small></button>
+</div></div></div>
+<div id="students" class="subview"><button class="soft small" data-home>← لوحة التحكم</button><div class="card"><h3 id="studentTitle">إضافة طالب</h3><form id="studentForm"><input type="hidden" id="sid"><div class="grid"><div class="field"><label>اسم الطالب</label><input id="sname" required></div><div class="field"><label>المستوى / الحلقة</label><input id="slevel" placeholder="مثال: الحلقة الثانية" required></div><div class="field"><label>اسم ولي الأمر</label><input id="guardian"></div><div class="field"><label>هاتف ولي الأمر (اختياري)</label><input id="phone" inputmode="tel" placeholder="مثال: 9677xxxxxxxx"></div><div class="field"><label>رمز الطالب الخاص</label><input id="scode" placeholder="مثال: NOOR4821" required></div><div class="field"><label>الصورة الشخصية للطالب</label><input id="sphoto" type="file" accept="image/*"><small class="muted">اضغط على الصورة لمشاهدتها مكبرة.</small><div id="studentPhotoPreview"></div></div><div class="field"><label>الحالة</label><select id="sstatus"><option>منتظم</option><option>يحتاج متابعة</option><option>متوقف مؤقتاً</option></select></div><div class="field full"><label>ملاحظات عامة</label><textarea id="snotes"></textarea></div></div><div class="row" style="margin-top:12px"><button class="green">حفظ بيانات الطالب</button><button type="button" id="clearStudent" class="soft">تفريغ الحقول</button></div><div id="studentMsg" class="notice"></div></form></div><div class="card"><h3>قائمة الطلاب</h3><input id="studentFilter" placeholder="ابحث باسم الطالب أو الرمز أو الحلقة"><div id="studentsList"></div></div></div>
+<div id="attendance" class="subview"><button class="soft small" data-home>← لوحة التحكم</button><div class="card"><h3>تسجيل الحضور والغياب</h3><form id="attendanceForm"><div class="grid"><div class="field"><label>ابحث عن الطالب بالاسم أو الرمز</label><input id="attSearch" class="searchline" placeholder="اكتب الاسم أو رقم الطالب"><select id="attStudent" required></select></div><div class="field"><label>التاريخ الميلادي والهجري</label><input id="attDate" type="date" required><small id="attHijri" class="date-hijri"></small></div><div class="field"><label>الحالة</label><select id="attStatus"><option>حاضر</option><option>غائب</option><option>متأخر</option><option>بعذر</option></select></div><div class="field"><label>ملاحظة</label><input id="attNote" placeholder="سبب الغياب أو ملاحظة"></div></div><button class="green" style="margin-top:12px">حفظ سجل الحضور</button><div id="attMsg" class="notice"></div></form></div><div class="card"><h3>سجل الحضور والغياب</h3><div id="attendanceList"></div></div></div>
+<div id="quran" class="subview"><button class="soft small" data-home>← لوحة التحكم</button><div class="card"><h3>متابعة الحفظ والقرآن الكريم</h3><form id="quranForm"><div class="grid"><div class="field"><label>ابحث عن الطالب لتسجيل متابعة الحفظ والقرآن الكريم</label><input id="qSearch" class="searchline" type="search" placeholder="اكتب اسم الطالب أو الرمز أو الحلقة..."><select id="qStudent" required></select></div><div class="field"><label>التاريخ الميلادي والهجري</label><input id="qDate" type="date" required><small id="qHijri" class="date-hijri"></small></div></div><p class="muted">اكتب بيانات المتابعة في خلايا الجدول. يمكنك إضافة أو حذف الصفوف والأعمدة، وتغيير عناوينها.</p><div id="qGrid"></div><button class="green" style="margin-top:12px">حفظ جدول متابعة القرآن</button><div id="qMsg" class="notice"></div></form></div><div class="card"><h3>سجلات القرآن</h3><div id="quranList"></div></div></div>
+<div id="subjects" class="subview"><button class="soft small" data-home>← لوحة التحكم</button><div class="card"><h3>تقييم العلوم الشرعية</h3><form id="subjectForm"><div class="grid"><div class="field"><label>ابحث عن الطالب لتقييم العلوم الشرعية</label><input id="subSearch" class="searchline" type="search" placeholder="اكتب اسم الطالب أو الرمز أو الحلقة..."><select id="subStudent" required></select></div><div class="field"><label>الفترة / الاختبار</label><input id="subPeriod" placeholder="مثال: تقييم الشهر الأول"></div></div><p class="muted">جدول مربعات قابل للتخصيص. اجعل أحد الأعمدة للدرجة، ويمكنك كتابة عبارات قصيرة داخل الخلايا.</p><div id="subGrid"></div><button class="green" style="margin-top:12px">حفظ جدول التقييم</button><div id="subMsg" class="notice"></div></form></div><div class="card"><h3>التقييمات المسجلة</h3><div id="subjectsList"></div></div></div>
+<div id="notices" class="subview"><button class="soft small" data-home>← لوحة التحكم</button><div class="card"><h3>إرسال إشعار أو استدعاء</h3><form id="noticeForm"><div class="grid"><div class="field"><label>ابحث عن الطالب بالاسم أو الرمز</label><input id="noticeSearch" class="searchline" placeholder="اكتب الاسم أو رقم الطالب"><select id="nStudent" required></select></div><div class="field"><label>نوع الرسالة</label><select id="nType"><option>إشعار عام</option><option>تنبيه كثرة الغياب</option><option>استدعاء ولي الأمر</option><option>ملاحظة تربوية</option><option>إنجاز وتشجيع</option></select></div><div class="field full"><label>عنوان الرسالة</label><input id="nTitle" required></div><div class="field full"><label>نص الرسالة</label><textarea id="nBody" required></textarea></div></div><button class="gold" style="margin-top:12px">نشر الإشعار للطالب وولي الأمر</button><div id="nMsg" class="notice"></div></form></div><div class="card"><h3>الرسائل المنشورة</h3><div id="noticesList"></div></div></div>
+<div id="appearance" class="subview"><button class="soft small" data-home>← لوحة التحكم</button><div class="card"><h3>إعدادات مظهر البرنامج</h3><div class="field"><label>لون البرنامج الأساسي</label><input id="appColor" type="color" value="#0f2c59"></div><div class="field" style="margin-top:10px"><label>شعار البرنامج الصغير بجانب اسم «متابعة الطلاب»</label><input id="appLogo" type="file" accept="image/*"><small class="muted">سيظهر الشعار داخل المربع الصغير المحدد بجانب اسم البرنامج في أعلى الصفحة.</small><div id="logoPreview" style="margin-top:8px"></div></div><div class="field" style="margin-top:12px"><label>صورة خلفية الترويسة العلوية (اختياري)</label><input id="appBanner" type="file" accept="image/*"><small class="muted">تظهر ممتدة على مساحة الترويسة العلوية كاملة.</small></div><div class="card" style="background:#f8fff8;margin-top:14px"><h3>إعداد التاريخ الهجري في جميع أقسام البرنامج</h3><div class="field"><label>طريقة حساب التاريخ الهجري</label><select id="hijriMode"><option value="auto">تلقائي حسب التقويم الهجري</option><option value="manual">يدوي — معايرة التاريخ يدوياً</option></select></div><div class="field" style="margin-top:9px"><label>معايرة التاريخ (عدد الأيام)</label><input id="hijriOffset" type="number" step="1" min="-30" max="30" value="0"><small class="muted">في الوضع اليدوي استخدم هذه الخانة لمعايرة اليوم؛ 1 للتقديم يوماً و-1 للتأخير يوماً. ينطبق على كل التواريخ في البرنامج.</small></div><p id="hijriPreview" class="pill"></p></div><div class="settings-preview" id="bannerPreview">معاينة ترويسة مدرسة النور</div><div class="row" style="margin-top:12px"><button id="saveAppearance" class="green">حفظ الإعدادات</button><button id="resetAppearance" class="soft">إعادة الافتراضي</button></div><div id="appearanceMsg" class="notice"></div></div></div>
+<div id="database" class="subview"><button class="soft small" data-home>← لوحة التحكم</button><div class="card"><h3>تأمين الاتصال بقاعدة البيانات</h3><p class="muted">سجّل الدخول بحساب Firebase Authentication الذي أنشأته في لوحة Firebase. لا تضع كلمة المرور في أي مكان آخر.</p><div class="grid"><div class="field"><label>البريد الإلكتروني لحساب المدير</label><input id="fbEmail" type="email" autocomplete="username" placeholder="البريد المسجل في Firebase"></div><div class="field"><label>كلمة مرور Firebase</label><input id="fbPassword" type="password" autocomplete="current-password" placeholder="كلمة مرور الحساب"></div></div><div class="row" style="margin-top:10px"><button id="fbLogin" class="primary">تسجيل الدخول الآمن</button><button id="fbLogout" class="soft">تسجيل الخروج من Firebase</button></div><div id="fbAuthMsg" class="notice"></div><p id="fbUid" class="muted" style="font-size:12px;overflow-wrap:anywhere"></p><hr style="border:0;border-top:1px solid #eee;margin:16px 0"><h3>مزامنة بيانات المركز</h3><input id="firebaseUrl" value="https://noor-student-tracking-default-rtdb.europe-west1.firebasedatabase.app" placeholder="رابط Firebase Realtime Database"><div class="row" style="margin-top:12px"><button id="saveUrl" class="primary">حفظ الرابط</button><button id="push" class="green">رفع البيانات</button><button id="pull" class="soft">سحب التحديثات</button></div><div id="dbMsg" class="notice"></div><p class="muted" style="font-size:12px">الرفع محمي بتسجيل دخول المدير. عند الضغط على «رفع البيانات»، يتم نشر ملفات الطلاب وتحديثها لتظهر لأولياء الأمور عند فتح روابطهم أو إدخال رموزهم.</p></div></div>
+<div id="security" class="subview"><button class="soft small" data-home>← لوحة التحكم</button><div class="card"><h3>تغيير كلمة مرور المدير</h3><div class="grid"><div class="field"><label>كلمة المرور الجديدة</label><input id="newPass" type="password"></div><div class="field"><label>تأكيد كلمة المرور</label><input id="confirmPass" type="password"></div></div><button id="changePass" class="green" style="margin-top:12px">حفظ كلمة المرور</button><div id="passMsg" class="notice"></div><p class="muted" style="font-size:12px">كلمة المرور في هذا النموذج التجريبي محفوظة في المتصفح. لا تستخدمه لحماية سجلات حقيقية قبل إعداد مصادقة آمنة على الخادم.</p></div></div>
+</div></section>
+<div class="footer">مدرسة النور لتحفيظ القرآن الكريم وعلومه الشرعية — الهجرين</div>
+</main><div id="zoomLayer" class="zoom-layer"><button class="zoom-close" id="zoomClose">إغلاق ✕</button><img id="zoomImage" alt="صورة الطالب مكبرة"></div>
+<script>
+const $=id=>document.getElementById(id), KEY="noor_center_tracking_v1", FKEY="noor_firebase_url";
+const uid=()=>Math.random().toString(36).slice(2,10)+Date.now().toString(36);
+const today=()=>{let d=new Date();return new Date(d.getTime()-d.getTimezoneOffset()*60000).toISOString().slice(0,10)};
+function shiftedDate(value){let d=new Date((value||today())+"T12:00:00");d.setDate(d.getDate()+Number(db.settings?.hijriOffset||0));return d}
+function hijriDate(value){try{return new Intl.DateTimeFormat("ar-SA-u-ca-islamic-umalqura",{day:"numeric",month:"long",year:"numeric"}).format(shiftedDate(value))+" هـ"}catch(e){return "التاريخ الهجري غير متاح"}}
+function dateLabel(value){return esc(value||"")+` <span class="date-hijri">${esc(hijriDate(value))}</span>`}
+function updateHijriPreview(){let el=$("hijriPreview");if(el)el.textContent="تاريخ اليوم: "+hijriDate(today());["attDate","qDate"].forEach(id=>{let out=$(id==="attDate"?"attHijri":"qHijri"),inp=$(id);if(out&&inp)out.textContent=hijriDate(inp.value||today())})}
+let db=load(), activeStudent=null, editingPhoto="", bannerData="", logoData="";
+if(!db.settings)db.settings={color:"#0f2c59",banner:"",logo:"",hijriMode:"auto",hijriOffset:0};else{db.settings.logo=db.settings.logo||"";db.settings.banner=db.settings.banner||"";db.settings.hijriMode=db.settings.hijriMode||"auto";db.settings.hijriOffset=Number(db.settings.hijriOffset||0);}
+db.students.forEach(s=>{if(!("photo" in s))s.photo="";});
+function load(){try{return JSON.parse(localStorage.getItem(KEY))||fresh()}catch{return fresh()}}
+function fresh(){return {adminPassword:"1234",students:[],attendance:[],quran:[],subjects:[],notices:[]}}
+function save(){localStorage.setItem(KEY,JSON.stringify(db))}
+function esc(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function msg(id,t,kind="ok"){let e=$(id);if(!e)return;e.textContent=t;e.className="notice show "+kind}
+function page(id){document.querySelectorAll(".page").forEach(x=>x.classList.toggle("active",x.id===id));$("tabs").classList.toggle("hidden",id==="gate");document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("active",b.dataset.tab===id))}
+function sub(id){document.querySelectorAll(".subview").forEach(x=>x.classList.toggle("active",x.id===id))}
+function student(id){return db.students.find(s=>s.id===id)}
+function studentShareUrl(code){const url=new URL(location.href);url.search="";url.hash="";url.searchParams.set("code",code.trim().toUpperCase());return url.toString()}
+function whatsappLink(s){
+  const link=studentShareUrl(s.code);
+  const text=`السلام عليكم ورحمة الله وبركاته،\nولي أمر الطالب: ${s.name} (${s.level})\nيمكنكم متابعة الحضور والحفظ والتقييمات والإشعارات مباشرة عبر الرابط التالي:\n${link}\nرمز الدخول الخاص: ${s.code}\nمدرسة النور لتحفيظ القرآن الكريم — الهجرين`;
+  const digits=String(s.phone||"").replace(/\D/g,"");
+  return digits?`https://wa.me/${digits}?text=${encodeURIComponent(text)}`:`https://wa.me/?text=${encodeURIComponent(text)}`;
+}
+function options(){
+  const searchIds={attStudent:"attSearch",qStudent:"qSearch",subStudent:"subSearch",nStudent:"noticeSearch"};
+  Object.entries(searchIds).forEach(([id,searchId])=>{
+    const select=$(id), previous=select.value, search=($(searchId)?.value||"").trim().toLowerCase();
+    const list=search?db.students.filter(s=>(s.name+" "+s.code+" "+s.level).toLowerCase().includes(search)):db.students;
+    select.innerHTML=list.map(s=>`<option value="${s.id}">${esc(s.name)} — ${esc(s.code)}</option>`).join("")||'<option value="">لا يوجد طالب مطابق</option>';
+    if(list.some(s=>s.id===previous))select.value=previous;
+  });
+}
+function countStatus(id,status){return db.attendance.filter(a=>a.studentId===id&&a.status===status).length}
+function gridState(headers,rows){return {headers:[...headers],rows:rows.map(r=>[...r])}}
+function drawEditor(target,state){let html=`<div class="grid-tools"><button type="button" class="soft" data-grid-action="row">＋ إضافة صف</button><button type="button" class="soft" data-grid-action="col">＋ إضافة عمود</button><button type="button" class="danger" data-grid-action="delrow">－ حذف آخر صف</button><button type="button" class="danger" data-grid-action="delcol">－ حذف آخر عمود</button></div><div class="grid-scroll"><table class="editable-grid"><thead><tr>${state.headers.map((h,i)=>`<th><input aria-label="عنوان العمود ${i+1}" data-head="${i}" value="${esc(h)}"></th>`).join("")}</tr></thead><tbody>${state.rows.map((r,ri)=>`<tr>${r.map((v,ci)=>`<td class="${/درجة|تقييم|علامة/.test(state.headers[ci])?'grade-cell':''}"><input aria-label="الصف ${ri+1} العمود ${ci+1}" data-cell="${ri},${ci}" value="${esc(v)}" placeholder="اكتب هنا"></td>`).join("")}</tr>`).join("")}</tbody></table></div>`;$(target).innerHTML=html;$(target).querySelectorAll("[data-head]").forEach(el=>el.oninput=()=>state.headers[+el.dataset.head]=el.value);$(target).querySelectorAll("[data-cell]").forEach(el=>el.oninput=()=>{let [r,c]=el.dataset.cell.split(",").map(Number);state.rows[r][c]=el.value});$(target).querySelectorAll("[data-grid-action]").forEach(b=>b.onclick=()=>{let a=b.dataset.gridAction;if(a==="row")state.rows.push(state.headers.map(()=>""));if(a==="col"){state.headers.push("عمود جديد");state.rows.forEach(r=>r.push(""))}if(a==="delrow"&&state.rows.length>1)state.rows.pop();if(a==="delcol"&&state.headers.length>1){state.headers.pop();state.rows.forEach(r=>r.pop())}drawEditor(target,state)})}
+let qGrid=gridState(["نوع المتابعة","السورة والموضع","من / إلى","التقييم"],[["حفظ جديد","","","" ]]);
+let subGrid=gridState(["المادة / المجال","موضوع التقييم","ملاحظات","الدرجة"],[["","","","" ]]);
+drawEditor("qGrid",qGrid);drawEditor("subGrid",subGrid);
+function readGrid(state){return {headers:[...state.headers],rows:state.rows.map(r=>[...r])}}
+function renderDashboard(){$("dashboardStats").innerHTML=[["الطلاب",db.students.length],["سجلات الحضور",db.attendance.length],["متابعات القرآن",db.quran.length],["الإشعارات",db.notices.length]].map(x=>`<div class="stat"><span>${x[0]}</span><b>${x[1]}</b></div>`).join("")}
+function renderStudents(){let q=($("studentFilter").value||"").toLowerCase();let arr=db.students.filter(s=>(s.name+" "+s.code+" "+s.level).toLowerCase().includes(q));$("studentsList").innerHTML=arr.length?arr.map(s=>`<div class="item"><b>${esc(s.name)}</b><p>${esc(s.level)} · الرمز: ${esc(s.code)} · ${esc(s.status)}</p><div class="row"><button type="button" class="whatsapp small" data-wa="${s.id}">مشاركة واتساب</button><button type="button" class="soft small" data-copy="${s.id}">نسخ الرابط</button><button type="button" class="soft small" data-edit="${s.id}">تعديل</button><button type="button" class="danger small" data-delete="${s.id}">حذف</button></div></div>`).join(""):'<p class="muted">لا يوجد طلاب مطابقون.</p>'}
+function renderAttendance(){$("attendanceList").innerHTML=db.attendance.slice().reverse().map(a=>`<div class="item"><b>${esc(student(a.studentId)?.name||"طالب محذوف")}</b><p>${dateLabel(a.date)} · ${esc(a.status)} · ${esc(a.note)}</p></div>`).join("")||'<p class="muted">لا توجد سجلات.</p>'}
+function tableHtml(record){let headers=record.headers||[],rows=record.rows||[];return `<div class="grid-scroll"><table class="editable-grid"><thead><tr>${headers.map(h=>`<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map((v,i)=>`<td>${esc(v||"—")}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`}
+function renderQuran(){$("quranList").innerHTML=db.quran.slice().reverse().map(q=>`<div class="item"><b>${esc(student(q.studentId)?.name||"طالب محذوف")} — متابعة القرآن</b><p>${dateLabel(q.date||"")}</p>${tableHtml(q)}</div>`).join("")||'<p class="muted">لا توجد متابعات قرآن.</p>'}
+function renderSubjects(){$("subjectsList").innerHTML=db.subjects.slice().reverse().map(x=>`<div class="item"><b>${esc(student(x.studentId)?.name||"طالب محذوف")} — ${esc(x.period||"تقييم")}</b>${tableHtml(x)}</div>`).join("")||'<p class="muted">لا توجد تقييمات.</p>'}
+function renderNotices(){$("noticesList").innerHTML=db.notices.slice().reverse().map(n=>`<div class="notice-card ${n.type==="استدعاء ولي الأمر"||n.type==="تنبيه كثرة الغياب"?"call":""}"><b>${esc(student(n.studentId)?.name||"طالب محذوف")} — ${esc(n.type)}</b><p><b>${esc(n.title)}</b></p><p>${esc(n.body)}</p><small>${dateLabel(n.date)}</small></div>`).join("")||'<p class="muted">لا توجد رسائل منشورة.</p>'}
+function renderAll(){options();renderDashboard();renderStudents();renderAttendance();renderQuran();renderSubjects();renderNotices();save()}
+function report(s){let at=db.attendance.filter(a=>a.studentId===s.id),present=at.filter(a=>a.status==="حاضر").length,abs=at.filter(a=>a.status==="غائب").length,rate=at.length?Math.round(present/at.length*100):0,qs=db.quran.filter(q=>q.studentId===s.id),subs=db.subjects.filter(x=>x.studentId===s.id),ns=db.notices.filter(n=>n.studentId===s.id);$("pName").textContent=s.name;$("pMeta").textContent=s.level+" · رمز الطالب: "+s.code;
+$("parentReport").innerHTML=`<div class="card"><div class="photo-wrap">${s.photo?`<img class="student-photo zoomable" src="${s.photo}" alt="الصورة الشخصية للطالب">`:""}<div><h3>الملف الشخصي</h3><b>${esc(s.name)}</b><p class="muted">${esc(s.level)} · ${esc(s.code)}</p><small class="muted">اضغط على الصورة لتكبيرها.</small></div></div></div><div class="card"><h3>ملخص المتابعة</h3><div class="stats"><div class="stat"><span>الحضور</span><b>${present}</b></div><div class="stat"><span>الغياب</span><b>${abs}</b></div><div class="stat"><span>نسبة الحضور</span><b>${rate}%</b></div><div class="stat"><span>متابعة القرآن</span><b>${qs.length}</b></div></div><p><b>الحالة:</b> ${esc(s.status)}</p><p><b>ملاحظات عامة:</b> ${esc(s.notes||"لا توجد")}</p></div>
+<div class="card"><h3>متابعة القرآن الكريم</h3>${qs.length?qs.slice().reverse().map(q=>`<div class="item"><b>متابعة القرآن</b><p>${dateLabel(q.date||"")}</p>${tableHtml(q)}</div>`).join(""):'<p class="muted">لا توجد متابعة مسجلة حتى الآن.</p>'}</div>
+<div class="card"><h3>تقييم العلوم الشرعية</h3>${subs.length?subs.slice().reverse().map(x=>`<div class="item"><b>${esc(x.period||"تقييم")}</b>${tableHtml(x)}</div>`).join(""):'<p class="muted">لا توجد تقييمات مسجلة.</p>'}</div>
+<div class="card"><h3>سجل الحضور والغياب</h3>${at.length?at.slice().reverse().map(a=>`<div class="item"><b>${dateLabel(a.date)} — ${esc(a.status)}</b><p>${esc(a.note||"")}</p></div>`).join(""):'<p class="muted">لا توجد سجلات.</p>'}</div>`;
+$("parentNotices").innerHTML=ns.length?ns.slice().reverse().map(n=>`<div class="notice-card ${n.type.includes("استدعاء")||n.type.includes("غياب")?"call":""}"><b>${esc(n.type)}: ${esc(n.title)}</b><p>${esc(n.body)}</p><small>${dateLabel(n.date)}</small></div>`).join(""):'<p class="muted">لا توجد إشعارات جديدة.</p>'}
+
+// --- Firebase موحّد (مصادقة المدير + جلب بيانات الطالب لولي الأمر) ---
+const firebaseConfig={apiKey:"AIzaSyBeMSX4cCzxeAj9J4H93_Beun0QOi_15EY",authDomain:"noor-student-tracking.firebaseapp.com",databaseURL:"https://noor-student-tracking-default-rtdb.europe-west1.firebasedatabase.app",projectId:"noor-student-tracking",storageBucket:"noor-student-tracking.firebasestorage.app",messagingSenderId:"651219574489",appId:"1:651219574489:web:9e7c0cf41f02929f7428c8"};
+let fbAuth=null,fbUser=null;
+function getBaseUrl(){return (localStorage.getItem(FKEY)||firebaseConfig.databaseURL).replace(/\/+$/,"")}
+function validUrl(u){try{let x=new URL(u);return ["https:","http:"].includes(x.protocol)&&(x.hostname.endsWith("firebasedatabase.app")||x.hostname.endsWith("firebaseio.com"))}catch{return false}}
+try{
+  if(window.firebase){
+    if(!firebase.apps.length)firebase.initializeApp(firebaseConfig);
+    fbAuth=firebase.auth();
+    fbAuth.onAuthStateChanged(user=>{
+      fbUser=user||null;
+      $("fbUid").textContent=user?"تم الاتصال بحساب Firebase. UID: "+user.uid:"لم يتم تسجيل الدخول بعد.";
+    });
+  }else{
+    msg("fbAuthMsg","لم تُحمّل مكتبة Firebase. تأكد من اتصال الإنترنت.","err");
+  }
+}catch(e){
+  msg("fbAuthMsg","تعذر تهيئة Firebase: "+(e.message||e),"err");
+}
+
+async function fetchPublicDataForParent(){
+  const u=getBaseUrl();
+  if(!validUrl(u))return false;
+  const r=await fetch(u+"/noor_center.json",{cache:"no-store"});
+  if(!r.ok)throw Error("HTTP "+r.status);
+  const d=await r.json();
+  if(d&&Array.isArray(d.students)){
+    db=d;
+    if(!db.settings)db.settings={color:"#0f2c59",banner:"",logo:"",hijriMode:"auto",hijriOffset:0};
+    save();
+    applyAppearance();
+    return true;
+  }
+  return false;
+}
+
+async function openStudentByCode(rawCode,forceRemote=true){
+  const code=(rawCode||"").trim().toUpperCase();
+  if(!code){msg("gateMsg","أدخل رمز الطالب الخاص.","err");return}
+  let s=db.students.find(x=>x.code.toUpperCase()===code);
+  if(forceRemote||!s){
+    msg("gateMsg","جارٍ جلب آخر البيانات من قاعدة البيانات…","");
+    try{
+      await fetchPublicDataForParent();
+      s=db.students.find(x=>x.code.toUpperCase()===code);
+    }catch(err){
+      if(!s){msg("gateMsg","تعذر الاتصال بقاعدة البيانات السحابية. تأكد من الإنترنت وصلاحية القراءة في Firebase.","err");return}
+    }
+  }
+  if(!s){msg("gateMsg","رمز الطالب غير صحيح أو غير مسجل.","err");return}
+  $("gateMsg").className="notice";
+  activeStudent=s.id;
+  report(s);
+  page("parent");
+}
+
+$("studentLogin").onclick=()=>openStudentByCode($("studentCode").value,true);
+$("parentRefresh").onclick=()=>{const s=student(activeStudent);if(s)openStudentByCode(s.code,true)};
+$("adminLogin").onclick=()=>{if($("adminPassword").value===db.adminPassword){$("adminPassword").value="";$("adminPanel").classList.remove("hidden");sub("home");page("admin");renderAll()}else msg("adminGateMsg","كلمة مرور المدير غير صحيحة.","err")};
+$("parentLogout").onclick=()=>{activeStudent=null;page("gate")};
+$("adminLogout").onclick=()=>{$("adminPanel").classList.add("hidden");page("gate")};
+document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>page(b.dataset.tab));
+document.querySelectorAll("[data-open]").forEach(b=>b.onclick=()=>sub(b.dataset.open));
+document.querySelectorAll("[data-home]").forEach(b=>b.onclick=()=>sub("home"));
+
+$("studentForm").onsubmit=e=>{e.preventDefault();let id=$("sid").value,code=$("scode").value.trim().toUpperCase();if(db.students.some(s=>s.code.toUpperCase()===code&&s.id!==id)){msg("studentMsg","هذا الرمز مستخدم لطالب آخر. اختر رمزاً مختلفاً.","err");return}let obj={id:id||uid(),name:$("sname").value.trim(),level:$("slevel").value.trim(),guardian:$("guardian").value.trim(),phone:$("phone").value.trim(),code,status:$("sstatus").value,notes:$("snotes").value.trim(),photo:editingPhoto||(id?student(id)?.photo:"")||""};if(id)db.students=db.students.map(s=>s.id===id?obj:s);else db.students.push(obj);$("studentForm").reset();$("sid").value="";editingPhoto="";$("studentPhotoPreview").innerHTML="";$("studentTitle").textContent="إضافة طالب";renderAll();msg("studentMsg","تم حفظ بيانات الطالب. رمز الدخول: "+code,"ok")};
+$("clearStudent").onclick=()=>{$("studentForm").reset();$("sid").value="";editingPhoto="";$("studentPhotoPreview").innerHTML="";$("studentTitle").textContent="إضافة طالب"};
+$("studentsList").onclick=async e=>{
+  let wa=e.target.closest("[data-wa]"),cp=e.target.closest("[data-copy]"),ed=e.target.closest("[data-edit]"),del=e.target.closest("[data-delete]");
+  if(wa){const s=student(wa.dataset.wa);if(s)window.open(whatsappLink(s),"_blank","noopener");return}
+  if(cp){const s=student(cp.dataset.copy);if(s){const link=studentShareUrl(s.code);try{await navigator.clipboard.writeText(link);msg("studentMsg","تم نسخ رابط متابعة "+s.name,"ok")}catch{prompt("انسخ رابط المتابعة:",link)}}return}
+  if(ed){let s=student(ed.dataset.edit);editingPhoto=s.photo||"";$("studentPhotoPreview").innerHTML=editingPhoto?`<img class="student-photo zoomable" src="${editingPhoto}" alt="صورة الطالب">`:"";$("sid").value=s.id;$("sname").value=s.name;$("slevel").value=s.level;$("guardian").value=s.guardian;$("phone").value=s.phone;$("scode").value=s.code;$("sstatus").value=s.status;$("snotes").value=s.notes;$("studentTitle").textContent="تعديل بيانات الطالب";$("studentForm").scrollIntoView({behavior:"smooth"})}
+  if(del&&confirm("هل تريد حذف الطالب وسجلاته؟")){let id=del.dataset.delete;db.students=db.students.filter(s=>s.id!==id);["attendance","quran","subjects","notices"].forEach(k=>db[k]=db[k].filter(x=>x.studentId!==id));renderAll()}
+};
+$("studentFilter").oninput=renderStudents;
+$("globalStudentSearch").oninput=()=>{let q=$("globalStudentSearch").value.trim().toLowerCase(),arr=q?db.students.filter(s=>(s.name+" "+s.code+" "+s.level).toLowerCase().includes(q)).slice(0,12):[];$("globalSearchResults").innerHTML=arr.length?arr.map(s=>`<div class="item"><b>${esc(s.name)}</b><p>${esc(s.level)} · ${esc(s.code)}</p><button type="button" class="soft small" data-find-student="${s.id}">فتح ملف الطالب في القائمة</button></div>`).join(""):q?'<p class="muted">لا توجد نتائج مطابقة.</p>':''};
+$("globalSearchResults").onclick=e=>{let b=e.target.closest("[data-find-student]");if(!b)return;sub("students");$("studentFilter").value=$("globalStudentSearch").value;renderStudents();$("studentsList").scrollIntoView({behavior:"smooth",block:"start"})};
+$("hijriMode").onchange=()=>{db.settings.hijriMode=$("hijriMode").value;updateHijriPreview()};$("hijriOffset").oninput=updateHijriPreview;
+$("attendanceForm").onsubmit=e=>{e.preventDefault();db.attendance.push({id:uid(),studentId:$("attStudent").value,date:$("attDate").value,status:$("attStatus").value,note:$("attNote").value.trim()});$("attNote").value="";renderAll();msg("attMsg","تم تسجيل الحضور/الغياب.","ok")};
+$("quranForm").onsubmit=e=>{e.preventDefault();db.quran.push({id:uid(),studentId:$("qStudent").value,date:$("qDate").value,...readGrid(qGrid)});qGrid=gridState(["نوع المتابعة","السورة والموضع","من / إلى","التقييم"],[["حفظ جديد","","",""]]);drawEditor("qGrid",qGrid);$("qDate").value=today();renderAll();msg("qMsg","تم حفظ جدول متابعة القرآن الكريم.","ok")};
+$("subjectForm").onsubmit=e=>{e.preventDefault();db.subjects.push({id:uid(),studentId:$("subStudent").value,date:today(),period:$("subPeriod").value.trim(),...readGrid(subGrid)});subGrid=gridState(["المادة / المجال","موضوع التقييم","ملاحظات","الدرجة"],[["","","",""]]);drawEditor("subGrid",subGrid);$("subPeriod").value="";renderAll();msg("subMsg","تم حفظ جدول تقييم العلوم الشرعية.","ok")};
+$("noticeForm").onsubmit=e=>{e.preventDefault();db.notices.push({id:uid(),studentId:$("nStudent").value,type:$("nType").value,title:$("nTitle").value.trim(),body:$("nBody").value.trim(),date:today()});$("noticeForm").reset();renderAll();msg("nMsg","تم نشر الرسالة في ملف الطالب. اضغط «رفع البيانات» من قسم قاعدة البيانات لتظهر فوراً لولي الأمر.","ok")};
+$("changePass").onclick=()=>{let a=$("newPass").value,b=$("confirmPass").value;if(a.length<6)return msg("passMsg","اجعل كلمة المرور ستة أحرف أو أرقام على الأقل.","err");if(a!==b)return msg("passMsg","كلمتا المرور غير متطابقتين.","err");db.adminPassword=a;save();$("newPass").value=$("confirmPass").value="";msg("passMsg","تم تغيير كلمة مرور المدير.","ok")};
+$("attDate").value=$("qDate").value=today();updateHijriPreview();$("attDate").onchange=updateHijriPreview;$("qDate").onchange=updateHijriPreview;
+
+$("firebaseUrl").value=getBaseUrl();
+$("saveUrl").onclick=()=>{let u=$("firebaseUrl").value.trim().replace(/\/+$/,"");if(!validUrl(u))return msg("dbMsg","أدخل رابط Firebase Realtime Database صحيحاً.","err");localStorage.setItem(FKEY,u);msg("dbMsg","تم حفظ رابط قاعدة البيانات.","ok")};
+$("fbLogin").onclick=async()=>{
+  if(!fbAuth)return msg("fbAuthMsg","تعذر تحميل مكتبة Firebase. تحقق من اتصال الإنترنت.","err");
+  let email=$("fbEmail").value.trim(),pass=$("fbPassword").value;
+  if(!email||!pass)return msg("fbAuthMsg","أدخل البريد الإلكتروني وكلمة مرور حساب Firebase.","err");
+  $("fbLogin").disabled=true;$("fbLogin").textContent="جارٍ تسجيل الدخول…";
+  try{const res=await fbAuth.signInWithEmailAndPassword(email,pass);$("fbPassword").value="";$("fbUid").textContent="تم الاتصال بحساب Firebase. UID: "+res.user.uid;msg("fbAuthMsg","نجح تسجيل الدخول إلى Firebase.","ok")}
+  catch(e){msg("fbAuthMsg","فشل تسجيل الدخول: "+(e.code||e.message),"err")}
+  finally{$("fbLogin").disabled=false;$("fbLogin").textContent="تسجيل الدخول الآمن"}
+};
+$("fbLogout").onclick=async()=>{try{if(fbAuth)await fbAuth.signOut();msg("fbAuthMsg","تم تسجيل الخروج من Firebase.","ok")}catch(e){msg("fbAuthMsg","تعذر تسجيل الخروج: "+e.message,"err")}};
+
+async function sync(method){
+  let u=getBaseUrl();
+  if(!validUrl(u))return msg("dbMsg","احفظ رابط Firebase أولاً.","err");
+  if(!fbAuth||!fbUser)return msg("dbMsg","سجّل الدخول إلى حساب Firebase أولاً قبل المزامنة.","err");
+  try{
+    let token=await fbUser.getIdToken(),url=u+"/noor_center.json?auth="+encodeURIComponent(token);
+    let r=await fetch(url,{method,headers:{"Content-Type":"application/json"},...(method==="PUT"?{body:JSON.stringify(db)}:{})});
+    if(!r.ok)throw Error("HTTP "+r.status+" — تحقق من قواعد Realtime Database.");
+    if(method==="GET"){
+      let d=await r.json();
+      if(!d||!Array.isArray(d.students))throw Error("البيانات غير صالحة أو أن قاعدة البيانات فارغة");
+      db=d;
+      if(!db.settings)db.settings={color:"#0f2c59",banner:"",logo:"",hijriMode:"auto",hijriOffset:0};
+      applyAppearance();renderAll();
+      if(activeStudent){let s=student(activeStudent);if(s)report(s);else page("gate")}
+    }else save();
+    msg("dbMsg",method==="PUT"?"تم رفع بيانات المركز إلى قاعدة البيانات بنجاح.":"تم سحب آخر البيانات من قاعدة البيانات.","ok");
+  }catch(err){msg("dbMsg","تعذرت المزامنة: "+err.message,"err")}
+}
+$("push").onclick=()=>sync("PUT");$("pull").onclick=()=>sync("GET");
+
+$("sphoto").onchange=()=>{let f=$("sphoto").files[0];if(!f)return;if(!f.type.startsWith("image/"))return msg("studentMsg","اختر ملف صورة صحيحاً.","err");let r=new FileReader();r.onload=()=>{let im=new Image();im.onload=()=>{let c=document.createElement("canvas"),scale=Math.min(1,1100/Math.max(im.width,im.height));c.width=Math.round(im.width*scale);c.height=Math.round(im.height*scale);c.getContext("2d").drawImage(im,0,0,c.width,c.height);editingPhoto=c.toDataURL("image/jpeg",.78);$("studentPhotoPreview").innerHTML=`<img class="student-photo zoomable" src="${editingPhoto}" alt="معاينة صورة الطالب">`};im.src=r.result};r.readAsDataURL(f)};
+document.addEventListener("click",e=>{let z=e.target.closest(".zoomable");if(z){$("zoomImage").src=z.src;$("zoomLayer").classList.add("open")}});
+$("zoomClose").onclick=()=>$("zoomLayer").classList.remove("open");
+$("zoomLayer").onclick=e=>{if(e.target===$("zoomLayer"))$("zoomLayer").classList.remove("open")};
+$("attSearch").oninput=()=>options();
+$("qSearch").oninput=()=>options();
+$("subSearch").oninput=()=>options();
+$("noticeSearch").oninput=()=>options();
+
+function applyAppearance(){
+  let c=db.settings?.color||"#0f2c59";
+  document.documentElement.style.setProperty("--navy",c);
+  document.documentElement.style.setProperty("--green",c);
+  document.documentElement.style.setProperty("--cream",tintColor(c,0.94));
+  document.documentElement.style.setProperty("--line",tintColor(c,0.82));
+  document.documentElement.style.setProperty("--ink",shadeColor(c,0.68));
+  let b=db.settings?.banner||"", l=db.settings?.logo||"";
+  document.querySelector(".top").style.backgroundImage=b?`url("${b}")`:"";
+  $("bannerPreview").style.backgroundImage=b?`linear-gradient(90deg,#0007,#0005),url("${b}")`:"";
+  $("appColor").value=c;
+  if($("hijriMode"))$("hijriMode").value=db.settings?.hijriMode||"auto";
+  if($("hijriOffset"))$("hijriOffset").value=Number(db.settings?.hijriOffset||0);
+  updateHijriPreview();
+  bannerData=b; logoData=l;
+  $("headerLogo").innerHTML=l?`<img src="${l}" alt="شعار البرنامج">`:"📖";
+  $("logoPreview").innerHTML=l?`<img src="${l}" alt="معاينة الشعار" style="width:48px;height:48px;object-fit:cover;border-radius:12px">`:"<span class='muted'>لم يتم رفع شعار بعد.</span>";
+}
+function tintColor(hex,amount){let n=parseInt(hex.slice(1),16),r=(n>>16)&255,g=(n>>8)&255,b=n&255;r=Math.round(r+(255-r)*amount);g=Math.round(g+(255-g)*amount);b=Math.round(b+(255-b)*amount);return "#"+[r,g,b].map(v=>v.toString(16).padStart(2,"0")).join("")}
+function shadeColor(hex,amount){let n=parseInt(hex.slice(1),16),r=(n>>16)&255,g=(n>>8)&255,b=n&255;r=Math.round(r*(1-amount));g=Math.round(g*(1-amount));b=Math.round(b*(1-amount));return "#"+[r,g,b].map(v=>v.toString(16).padStart(2,"0")).join("")}
+function readCompressedImage(file,maxSide,quality,callback){
+  if(!file || !file.type.startsWith("image/")){msg("appearanceMsg","اختر ملف صورة صحيحاً.","err");return}
+  let reader=new FileReader();
+  reader.onload=()=>{let im=new Image();im.onload=()=>{let scale=Math.min(1,maxSide/Math.max(im.width,im.height));let canvas=document.createElement("canvas");canvas.width=Math.round(im.width*scale);canvas.height=Math.round(im.height*scale);canvas.getContext("2d").drawImage(im,0,0,canvas.width,canvas.height);callback(canvas.toDataURL("image/jpeg",quality))};im.src=reader.result};
+  reader.readAsDataURL(file);
+}
+$("appLogo").onchange=()=>{let f=$("appLogo").files[0];if(!f)return;readCompressedImage(f,500,.84,data=>{logoData=data;$("logoPreview").innerHTML=`<img src="${data}" alt="معاينة الشعار" style="width:48px;height:48px;object-fit:cover;border-radius:12px">`})};
+$("appBanner").onchange=()=>{let f=$("appBanner").files[0];if(!f)return;readCompressedImage(f,1500,.78,data=>{bannerData=data;$("bannerPreview").style.backgroundImage=`linear-gradient(90deg,#0007,#0005),url("${data}")`})};
+$("appColor").oninput=()=>{let c=$("appColor").value;document.documentElement.style.setProperty("--navy",c);document.documentElement.style.setProperty("--green",c);document.documentElement.style.setProperty("--cream",tintColor(c,.94));document.documentElement.style.setProperty("--line",tintColor(c,.82));document.documentElement.style.setProperty("--ink",shadeColor(c,.68))};
+$("saveAppearance").onclick=()=>{db.settings={...(db.settings||{}),color:$("appColor").value,banner:bannerData,logo:logoData,hijriMode:$("hijriMode").value,hijriOffset:Math.max(-30,Math.min(30,Number($("hijriOffset").value||0)))};save();applyAppearance();msg("appearanceMsg","تم حفظ الإعدادات، وسيظهر ضبط التاريخ الهجري في جميع أقسام البرنامج.","ok");updateHijriPreview();renderAll()};
+$("resetAppearance").onclick=()=>{db.settings={...(db.settings||{}),color:"#0f2c59",banner:"",logo:"",hijriMode:"auto",hijriOffset:0};bannerData="";logoData="";save();applyAppearance();msg("appearanceMsg","تمت إعادة الألوان والشعار الافتراضي.","ok")};
+
+renderAll();applyAppearance();
+// فتح ملف الطالب تلقائياً إذا جاء ولي الأمر من رابط واتساب (?code=...)
+const initialCode=new URLSearchParams(location.search).get("code");
+if(initialCode){$("studentCode").value=initialCode.toUpperCase();openStudentByCode(initialCode,true);}
+</script>
+</body></html>
