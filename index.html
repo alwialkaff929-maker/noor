@@ -257,7 +257,9 @@ $("resetAppearance").onclick=()=>{db.settings={...(db.settings||{}),color:"#0f2c
 
 renderAll();applyAppearance();
 // فتح ملف الطالب تلقائياً إذا جاء ولي الأمر من رابط واتساب (?code=...)
-const initialCode=new URLSearchParams(location.search).get("code");
-if(initialCode){$("studentCode").value=initialCode.toUpperCase();openStudentByCode(initialCode,true);}
+const initialCode = new URLSearchParams(location.search).get("code");
+if (initialCode && $("studentCode")) {
+  $("studentCode").value = initialCode;
+} 
 </script>
 </body></html>
